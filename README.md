@@ -9,6 +9,14 @@ Servidor MCP do [SendNF](https://sendnf.com/mcp/): emita NFS-e e NFC-e conversan
 
 Este repositório tem só o manifesto, exemplos e a lista de ferramentas. O código do produto é privado.
 
+## Registro oficial de MCP e pacote `npx`
+
+O servidor está no registro oficial de MCP como `io.github.sendnf/sendnf`. Desde 15/12/2026 o `server.json` e a
+publicação no registro moram em [sendnf/sendnf-js](https://github.com/sendnf/sendnf-js) (`packages/mcp`), junto do
+pacote [`@sendnf/mcp`](https://github.com/sendnf/sendnf-js/tree/main/packages/mcp#readme), que roda o mesmo servidor por
+stdio com `npx -y @sendnf/mcp` (para clientes que não falam HTTP). Este repositório não publica mais no registro, para o
+nome ter uma fonte só.
+
 ## Configuração
 
 ```json
