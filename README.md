@@ -1,5 +1,7 @@
 # SendNF MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sendnf-sendnf-mcp-3cd5b297/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sendnf-sendnf-mcp-3cd5b297)
+
 Servidor MCP do [SendNF](https://sendnf.com/mcp/): emita NFS-e e NFC-e conversando com o seu agente de IA. Consulta de CNPJ, código de serviço, pré-emissão, emissão e cancelamento.
 
 - URL: `https://api.sendnf.com/mcp` (Streamable HTTP, sem sessão)
